@@ -1,0 +1,16 @@
+{
+  "id": "paseo-project-icons",
+  "name": "Project Icons",
+  "description": "Give every project an icon you recognise at a glance: a fitting emoji on a warm autumn colour.",
+  "icon": "assets/icon.png",
+  "media": ["assets/projects.png", "assets/editor.png"],
+  "translations": {
+    "ko": {
+      "name": "프로젝트 아이콘",
+      "description": "프로젝트마다 어울리는 이모지와 따뜻한 가을색 배경으로 한눈에 알아볼 수 있는 아이콘을 만들어 줍니다."
+    }
+  },
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
