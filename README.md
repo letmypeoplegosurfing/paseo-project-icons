@@ -1,34 +1,32 @@
 # Project Icons
 
-**Find your project before you read its name.** Project Icons gives every project in [Paseo](https://paseo.sh) an icon in the style of an iOS app: an emoji that fits the project, on a warm autumn colour of its own.
+**Find a project before you read its name.** Project Icons gives every project in [Paseo](https://paseo.sh) an emoji that fits, on a warm autumn colour that sets it apart.
 
 ![The list of projects with their icons and suggestions](assets/projects.png)
 
-- **Suggestions that make sense.** `payroll-2026` gets a banknote, `recipe-box` a pan, `결혼식-준비` a ring. They come from the names, the README title and the languages of a project, in English and Korean, and are worked out on your own machine.
-- **Colours you can tell apart.** 32 autumn colours close to gruvbox. The plugin picks those that make the emoji easy to see and that differ from your other projects, most of all from the next ones in the sidebar.
-- **All projects in one click,** and one click to undo it.
-- **All your hosts on one page.** See and change the icons of every host where the plugin is installed.
-- **Make it yours.** Search all emoji in English or Korean, and pick a colour from the palette or your own, with a preview at the size of the sidebar.
-- **Your icons are safe.** A logo of the project or a picture you chose is never replaced unless you say so for that project.
-- **Everywhere in Paseo.** The icons are ordinary project icons, so the sidebar, phones and other plugins show them too.
+- **One click for all.** `payroll-2026` gets a banknote, `recipe-box` a pan, `결혼식-준비` a ring. One more click undoes it.
+- **Easy to tell apart.** 32 colours close to gruvbox, chosen so that the emoji stands out and neighbours in the sidebar differ.
+- **Make it yours.** Any emoji, any colour, with a preview at the size of the sidebar.
+- **All your hosts on one page.** Change icons wherever the plugin is installed.
+- **Your logos are safe.** A logo or a picture you chose is replaced only if you say so for that project.
 
 ![Choosing an emoji and a background](assets/editor.png)
 
 The emoji are those of your system. The pictures here show Noto Emoji; a Mac draws Apple's.
 
-Everything it does, and its limits: [OVERVIEW.md](OVERVIEW.md).
+Every feature and limit: [Project Icons in detail](docs/DETAILS.md).
 
 ## Install
 
 Needs Paseo 0.22.4 or later.
 
 ```bash
-paseo plugin install github:letmypeoplegosurfing/paseo-project-icons
+paseo plugin install letmypeoplegosurfing/project-icons
 ```
 
 Then open the plugin under Settings > Plugins and press Open. If your app has several hosts, install it on each host whose icons you want to change.
 
-Plugins are trusted code: the server part runs without a sandbox on the machine of the Paseo daemon. This one changes icons over Paseo's local connection, see [OVERVIEW.md](OVERVIEW.md#how-icons-are-changed).
+Plugins are trusted code: the server part runs without a sandbox on the machine of the Paseo daemon. This one changes icons over Paseo's local connection, see [the details](docs/DETAILS.md#how-icons-are-changed).
 
 ## Develop
 

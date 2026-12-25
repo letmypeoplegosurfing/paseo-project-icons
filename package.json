@@ -6,6 +6,7 @@
     "paseo-plugin.json",
     "OVERVIEW.md",
     "OVERVIEW.*.md",
+    "docs/",
     "THIRD-PARTY-NOTICES.txt",
     "index.client.ts",
     "index.client.tsx",
