@@ -1,4 +1,4 @@
-Find a project before you read its name. Project Icons gives each project an emoji that fits, on a warm autumn colour that sets it apart in the sidebar.
+Find a project before you read its name. Project Icons gives each project an emoji icon that fits, on a warm autumn background colour that sets it apart in the sidebar.
 
 ## One click for all projects
 
