@@ -1,10 +1,11 @@
-# Project Icons
+# Auto Project Icons
 
-**Find a project before you read its name.** Project Icons gives every project in [Paseo](https://paseo.sh) an emoji that fits, on a warm autumn colour that sets it apart.
+**Your projects get their icons automatically.** Auto Project Icons picks an emoji that fits and a warm autumn colour for every project in [Paseo](https://paseo.sh), so you find it before you read its name.
 
 ![The list of projects with their icons and suggestions](assets/projects.png)
 
 - **One click for all.** `payroll-2026` gets a banknote, `recipe-box` a pan, `결혼식-준비` a ring. One more click undoes it.
+- **New projects by themselves.** Turn on one setting, and each project that you add gets its icon a few seconds later (with a Mac as the host).
 - **Easy to tell apart.** 32 colours close to gruvbox, chosen so that the emoji stands out and neighbours in the sidebar differ.
 - **Make it yours.** Any emoji, any colour, with a preview at the size of the sidebar.
 - **All your hosts on one page.** Change icons wherever the plugin is installed.

@@ -1,13 +1,13 @@
 {
   "id": "paseo-project-icons",
-  "name": "Project Icons",
-  "description": "Find a project in the sidebar before you read its name: one click gives every project a fitting emoji icon on a warm autumn background color, with automatic suggestions, an emoji picker and a gruvbox-like color palette.",
+  "name": "Auto Project Icons",
+  "description": "Automatic icons for all your projects: picks a fitting emoji and a warm autumn background color from the name, README and files of each project. One click for all projects, and new ones can get theirs by themselves. With an emoji picker and a gruvbox-like color palette.",
   "icon": "assets/icon.png",
   "media": ["assets/projects.png", "assets/editor.png"],
   "translations": {
     "ko": {
-      "name": "프로젝트 아이콘",
-      "description": "이름을 읽기 전에 사이드바에서 프로젝트를 찾을 수 있도록, 어울리는 이모지 아이콘과 따뜻한 가을색 배경색을 자동으로 제안하고 클릭 한 번에 모든 프로젝트에 입혀 줍니다."
+      "name": "자동 프로젝트 아이콘",
+      "description": "프로젝트 아이콘을 자동으로 만듭니다. 이름, README, 파일을 보고 어울리는 이모지와 따뜻한 가을색 배경색을 골라 클릭 한 번에 모든 프로젝트에 넣고, 새 프로젝트에는 저절로 넣도록 설정할 수 있습니다."
     }
   },
   "requirements": {

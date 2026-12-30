@@ -1,8 +1,12 @@
-Find a project before you read its name. Project Icons gives each project an emoji icon that fits, on a warm autumn background colour that sets it apart in the sidebar.
+Your projects get their icons automatically. Auto Project Icons picks an emoji that fits and a warm autumn background colour for each project, so you find it in the sidebar before you read its name.
 
 ## One click for all projects
 
-The plugin reads the name, the README title and the kinds of files, and suggests an icon for every project: a banknote for `payroll-2026`, a pan for `recipe-box`. Apply them all at once, and undo them just as fast.
+The plugin reads the name, the README title and the kinds of files, and picks an icon for every project: a banknote for `payroll-2026`, a pan for `recipe-box`. Apply them all at once, and undo them just as fast.
+
+## New projects by themselves
+
+Turn on "Icons for new projects" in the settings, and every project that you add gets its icon a few seconds later. You do not have to open the plugin again.
 
 ## Easy to tell apart
 
@@ -22,6 +26,7 @@ Projects of every host in your app appear in one list. Search, apply and undo wo
 
 - Logos of projects and pictures that you chose are never replaced unless you apply an icon to that project.
 - Icons change only on hosts where the plugin is installed. Projects on other hosts are shown, but cannot be changed.
+- Icons for new projects need a Mac as the host. Projects with a logo of their own keep it.
 - With more than about 25 projects, colours start to repeat.
 - On Linux and Windows hosts, icons are applied from the desktop app or a browser, not from the phone app.
 - Suggestions are made on the host without a network connection. Suggestions from an AI model are optional, start only when you press "Ask", and use your quota.
